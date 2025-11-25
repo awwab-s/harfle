@@ -13,7 +13,7 @@ export const KEYBOARD_LAYOUT: Record<LanguageKey, string[]> = {
     "و پ د ذ ر ز ژ ط ظ",
   ],
   arabic: [
-    "د ج ح خ ه ع غ ف ق ث ص ض",
+    "ج ح خ ه ع غ ف ق ث ص ض",
     "ط ك م ن ت ا ل ب ي س ش",
     "د ظ ز و ة ر ء ذ",
   ],
